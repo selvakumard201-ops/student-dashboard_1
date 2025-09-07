@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Dashboard - Single File</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+margin: 0;
+background: #1722b6;
+}
+.navbar {
+background-color: #571d2f;
+overflow: hidden;
+padding: 0;
+position: sticky;
+top: 0;
+}
+.navbar a {
+float: left;
+display: block;
+color: #fff;
+text-align: center;
+padding: 16px 20px;
+text-decoration: none;
+font-size: 1.1em;
+transition: background .2s;
+}
+.navbar a:hover {
+background-color: #361986;
+}
+.navbar a.active {
+background-color: #04AA6D;
+color: rgb(16, 6, 94);
+}
+.content {
+padding: 40px;
+}
+/* simple section spacing */
+.section-sep { height: 1px; background: rgba(255,255,255,.15); margin: 0 40px; }
+</style>
+</head>
+<body>
+
+<div class="navbar">
+  <a href="#home" class="active">Home</a>
+  <a href="#contact">Contact</a>
+  <a href="#certificate">Certificate</a>
+  <a href="#resume">Resume</a>
+</div>
+
+<!-- Home (from index.html) -->
+<div id="home" class="content">
+  <center>
+    <h1>Welcome to the Student Dashboard!</h1>
+    <p>Use the navigation bar to explore certificates, your resume, and contact page.</p>
+  </center>
+</div>
+
+<div class="section-sep"></div>
+
+<!-- Contact (from contact.html) -->
+<div id="contact" class="content">
+  <h1>Contact</h1>
+  <p>Email: student@email.com</p>
+  <p>Phone: 123-456-7890</p>
+  <p>Location: Your City, Country</p>
+</div>
+
+<div class="section-sep"></div>
+
+<!-- Certificate (from certificate.html) -->
+<div id="certificate" class="content">
+  <h1>Certificates</h1>
+  <ul>
+    <li>HTML5 Fundamentals</li>
+    <li>CSS3 Advanced</li>
+    <li>JavaScript Essentials</li>
+  </ul>
+</div>
+
+<div class="section-sep"></div>
+
+<!-- Resume (from resume.html) -->
+<div id="resume" class="content">
+  <h1>Resume</h1>
+  <p><strong>Name:</strong> Selvakumar</p>
+  <p><strong>Email:</strong> selva2008@gmail.com</p>
+  <p><strong>Education:</strong> Bsc Computer Science with Artificial Intelligence</p>
+  <p><strong>Skills:</strong> HTML, CSS, JavaScript</p>
+</div>
+
+</body>
+</html>
